@@ -23,6 +23,7 @@ export default function SmoothScroll() {
       if (lenis.isScrolling === "smooth" && Math.abs(window.scrollY - lenis.animatedScroll) > 60) lenis.reset();
     };
     window.addEventListener("scroll", onScroll, { passive: true });
+    window.__lenis = lenis;
     let raf;
     const loop = (time) => {
       lenis.raf(time);

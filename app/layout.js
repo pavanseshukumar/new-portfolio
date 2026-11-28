@@ -1,14 +1,10 @@
-import { Chivo } from "next/font/google";
+import { Inter, Unbounded } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 import Cursor from "@/components/Cursor";
 
-const chivo = Chivo({
-  subsets: ["latin"],
-  weight: ["400", "700", "900"],
-  variable: "--font-chivo",
-  display: "swap",
-});
+const display = Unbounded({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-display", display: "swap" });
+const text = Inter({ subsets: ["latin"], variable: "--font-text", display: "swap" });
 
 export const metadata = {
   title: "Pavan Seshu Kumar · Full-stack & AI web developer",
@@ -22,12 +18,12 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: "#ff7a1f",
+  themeColor: "#0a1220",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={chivo.variable}>
+    <html lang="en" className={`${display.variable} ${text.variable}`}>
       <head>
         <noscript>
           <style>{`[style*="opacity:0"],[style*="opacity: 0"]{opacity:1!important;transform:none!important}`}</style>
