@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Pavan Seshu Kumar — portfolio
 
-## Getting Started
-
-First, run the development server:
+A one-page portfolio built with Next.js 16 (App Router), [Motion](https://motion.dev) for animation and
+[Lenis](https://lenis.darkroom.engineering) for smooth scrolling.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build && npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What's on the page
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- **Hero** — the name set as a monument that comes apart on scroll, plus a live "Ask about Pavan" chat
+  that answers from the résumé (`lib/ask.js`, no backend).
+- **Intro** — an Assess Pro exam screen whose code editor types itself.
+- **Work** — six projects on a pinned stage; each one tears down the middle as you scroll and opens a
+  drawer with the full write-up.
+- **Figures, About, Stack, Contact, Footer** — count-up numbers, the record, an accordion of skills,
+  the email as display type.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Editing content
 
-## Learn More
+All text lives in `lib/content.js` (projects, figures, stack) and `lib/ask.js` (chat answers).
+The UI fragments in `components/fragments/` are drawn in HTML; their sample labels illustrate the
+features and are not screenshots of the shipped products. Replace them with real screenshots when you have them.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The résumé download is `public/Pavan_Seshu_Kumar_Resume.pdf`.
